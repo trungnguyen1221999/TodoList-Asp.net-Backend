@@ -1,0 +1,6 @@
+@LA2_HostAddress = http://localhost:5140
+
+GET {{LA2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
